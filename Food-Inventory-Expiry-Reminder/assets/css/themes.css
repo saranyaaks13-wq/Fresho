@@ -1,0 +1,6 @@
+:root,[data-theme=green]{--primary:#2f7d4f;--secondary:#e3f3e6;--bg:#f6f3e8;--text:#173323;--btn:#2f7d4f;--card:#fffdf7;--hero:linear-gradient(135deg,#1f5c3a,#3a9b64 60%,#9bd6a8);--hero-text:#fff;--font:'Nunito','Segoe UI',system-ui,sans-serif;--font-head:'Fraunces',Georgia,serif;--radius:16px}
+[data-theme=botanical]{--primary:#5b6e3c;--secondary:#e8e2cf;--bg:#f1ecdc;--text:#2f3524;--btn:#6b7f45;--card:#fbf8ee;--hero:linear-gradient(135deg,#3f4d28,#7a8f4e 60%,#c9b98a);--hero-text:#fff}
+[data-theme=minimal]{--primary:#3d8b5a;--secondary:#eef5f0;--bg:#ffffff;--text:#1d2b22;--btn:#3d8b5a;--card:#ffffff;--hero:linear-gradient(135deg,#e9f5ed,#cfe9d8);--hero-text:#1d4a30}
+[data-theme=pastel]{--primary:#e07a9b;--secondary:#fde4ec;--bg:#fff6f2;--text:#4a3556;--btn:#b79cf0;--card:#ffffff;--hero:linear-gradient(135deg,#fbcfe8,#e9d5ff,#c7f0e0);--hero-text:#4a3556}
+[data-theme=dark]{--primary:#5fd08a;--secondary:#1e2d25;--bg:#0f1a14;--text:#e6f2ea;--btn:#2a9d5c;--card:#172419;--hero:linear-gradient(135deg,#06140d,#14432a 70%,#1f6b42);--hero-text:#fff}
+[data-theme=garden]{--primary:#e4572e;--secondary:#fff0d6;--bg:#fffaf0;--text:#2b3a1f;--btn:#3f9d4f;--card:#ffffff;--hero:linear-gradient(135deg,#ff9a4d,#f5c542 50%,#79c97c);--hero-text:#2b2a14}

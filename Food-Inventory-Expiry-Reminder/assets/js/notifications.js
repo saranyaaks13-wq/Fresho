@@ -1,0 +1,5 @@
+const Notify={
+groups(items){const g={expired:[],tomorrow:[],three:[],seven:[]};items.filter(i=>i.state==='available').forEach(i=>{const n=Expiry.days(i.expiry);if(n<0)g.expired.push(i);else if(n===1)g.tomorrow.push(i);else if(n<=3)g.three.push(i);else if(n<=7)g.seven.push(i)});return g},
+async enable(){if(!('Notification' in window))return'Notifications are not supported in this browser.';const p=await Notification.requestPermission();const s=Store.settings();s.notify=p==='granted';Store.saveSettings(s);return p==='granted'?'Browser notifications enabled.':'Permission was not granted.'},
+check(){const s=Store.settings();if(!s.notify||!('Notification' in window)||Notification.permission!=='granted')return;const today=new Date().toISOString().slice(0,10);
+Store.items().filter(i=>i.state==='available'&&Expiry.days(i.expiry)<=3&&s.notified[i.id]!==today).forEach(i=>{try{new Notification('Fresho: use '+i.name+' soon',{body:'Expires '+Expiry.label(Expiry.days(i.expiry)),icon:'assets/icons/icon-192.png'});s.notified[i.id]=today}catch(e){}});Store.saveSettings(s)}};
